@@ -1,0 +1,12 @@
+.DS_Store
+work/
+art-test/
+__pycache__/
+*.pyc
+node_modules/
+release/*.mp4
+release/*.zip
+.idea/*
+!.idea/Gatewake.iml
+!.idea/modules.xml
+!.idea/inspectionProfiles/
